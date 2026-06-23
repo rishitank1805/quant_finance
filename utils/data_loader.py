@@ -1,6 +1,6 @@
 import os
 from pathlib import Path
-from logger import get_logger
+from .logger import get_logger
 import yfinance as yf
 import pandas as pd
 
@@ -46,10 +46,3 @@ def get_data_by_ticker(ticker: str, start_date: str, end_date: str) -> pd.DataFr
         logger.info(f"Data downloaded: and saved in {file_path}")
 
         return data
-
-
-# testing the function
-get_data_by_ticker("AAPL", '2025-01-01', '2025-02-28')
-
-
-
